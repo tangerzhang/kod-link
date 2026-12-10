@@ -1,0 +1,8 @@
+line	value	pass
+20x precision >= 0.90	0.9961306784907554	True
+20x recall >= 0.50	0.9846595960222456	True
+20x f1 >= 0.60	0.9903619217932855	True
+30x precision >= 0.90	0.9955425024474578	True
+30x recall >= 0.50	0.9881328950360768	True
+30x f1 >= 0.60	0.991823860217062	True
+recall spread (max-min)/max over 10x/20x/30x <= 0.30	0.022115284025525667	True

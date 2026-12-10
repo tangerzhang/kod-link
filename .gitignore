@@ -1,0 +1,13 @@
+# build and test artefacts
+bin/hsk
+selftest.log
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# benchmark working directory and job logs
+benchmark_data/
+logs/
+*.out
+*.err

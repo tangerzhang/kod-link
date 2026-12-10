@@ -1,0 +1,2 @@
+runs	truth	pred	TP	FP	FN	precision	recall	f1	callable	fn_uncallable	fn_uncallable_frac	fp_per_mb	fp_duplicate	fn_rejected	fn_merged	fn_not_significant	median_dist	identity
+1539.0	145107.0	279014.0	142160.0	562.0	2947.0	0.9960622749120668	0.9796908488219038	0.9878087336578315	0.9344823261858349	2071.0	0.7027485578554462	0.0009444808288037749	11.0	560.0	0.0	405.0	89.0	99

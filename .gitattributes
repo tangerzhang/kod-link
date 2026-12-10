@@ -1,0 +1,9 @@
+# Normalize line endings in the repository.
+* text=auto eol=lf
+
+# Windows batch files use CRLF.
+*.bat text eol=crlf
+
+# Shell scripts and the extensionless launcher must always use LF.
+*.sh text eol=lf
+bin/kod text eol=lf

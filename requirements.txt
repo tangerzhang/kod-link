@@ -1,0 +1,9 @@
+# No third-party Python packages are required; the toolkit uses only the
+# Python 3.7+ standard library.
+#
+# Build requirements:
+#   * a C++17 compiler (g++ or clang++)
+#   * zlib development headers (libz)
+#
+# Optional:
+#   * pigz  - multi-threaded decompression of gzip-compressed inputs
